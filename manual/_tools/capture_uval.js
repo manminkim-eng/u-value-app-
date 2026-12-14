@@ -23,7 +23,7 @@ const SHOTS=[
  {id:'s06_detail',tab:'input',clip:'card:부위별 상세 산출 근거',m:[['row:0','실외 표면저항'],['row:2','재료층'],['row:5','실내 표면저항'],['row:6','총 열저항']]},
  {id:'s07_fail',tab:'input',pre:"__setNum(1,0,80)",post:"__setNum(1,0,155)",clip:'viewport',m:[['.sum-bar-wrap','요약 스트립 판정'],['.vc-a','설계값'],['.v3 .vc:nth-child(3)','판정'],['.t-grid','별표3 허용 두께']]},
  {id:'s08_a4',tab:'a4',clip:'viewport',m:[['.mm-btn-print','인쇄 / PDF 저장'],['#btn-jpg','JPG 저장'],['#a4Page .a4-tit','A4 계산서']]},
- {id:'s09_a4page',tab:'a4',clip:'#a4Page',cropBottom:'.a4-footer',m:[['.a4-head2','공사명·근거·작성'],['a4sub:1.','검토 조건'],['.a4-verdict','판정 결과'],['.a4-tbl','산출 근거'],['.a4-ubar','U 산출식'],['a4sub:4.','적용 기준']]},
+ {id:'s09_a4page',tab:'a4',clip:'#a4Page',cropBottom:'#a4Page .a4-ubar ~ table',m:[['.a4-head2','공사명 · 작성일 · 작성자'],['a4sub:1.','검토 조건'],['.a4-verdict','판정 결과'],['.a4-tbl','산출 근거'],['.a4-ubar','U 산출식'],['a4sub:4.','적용 기준']]},
  {id:'s10_material',tab:'mat',pre:"[...document.querySelectorAll('.mat-group-hd')][1].click()",clip:'viewport',m:[['.mat-wrap input','재료명 검색'],['text~가급','등급 범례'],['.mat-cat-bar','대분류'],['.mat-group-hd:nth-of-type(1)','중분류'],['mrow','재료·열전도율']]},
  {id:'s11_search',tab:'mat',pre:"[...document.querySelectorAll('.mat-cat-btn')].find(b=>b.textContent.includes('C.')).click();__setSearch('경량')",post:"__setSearch('');[...document.querySelectorAll('.mat-cat-btn')].find(b=>b.textContent.includes('K.')).click()",clip:'viewport',m:[['.mat-cat-btn.active','대분류 선택'],['.mat-wrap input','검색어']]},
  {id:'s12_rts',tab:'rts',clip:'.full-panel',m:[['text:📤','RTS 전송'],['text~RTS 계산 연계','연계 U값'],['text~연동 프로젝트','프로젝트 정보'],['text~부위별 열관류율 요약','부위별 요약'],['text~RTS 부하계산 수행 절차','수행 절차']]},
